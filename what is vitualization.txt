@@ -1,0 +1,3 @@
+what is vitualization
+
+      process of creating virtual machine

@@ -1,0 +1,4709 @@
+[
+  {
+    "id": 1774664794461,
+    "timestamp": "2026-03-28T07:56:34.461609",
+    "file": "C:\\Users\\acer\\Documents\\4964 7230 8085 2661.txt",
+    "severity": "critical",
+    "summary": "Sensitive patterns: password_inline, aws_key, credit_card, connection_string | Keywords: do not share, cardholder, confidential, cvv",
+    "methods": [],
+    "entropy": 5.36,
+    "patterns": [
+      "credit_card",
+      "aws_key",
+      "password_inline",
+      "connection_string"
+    ],
+    "keywords": [
+      "do not share",
+      "cardholder",
+      "confidential",
+      "cvv",
+      "expiry",
+      "password"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664792359,
+    "timestamp": "2026-03-28T07:56:32.359316",
+    "file": "C:\\Users\\acer\\Downloads\\WEB APPLICATION.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.9325 bits/byte) | Keywords: cvv, ssn",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.9325,
+    "patterns": [],
+    "keywords": [
+      "cvv",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664789797,
+    "timestamp": "2026-03-28T07:56:29.797163",
+    "file": "C:\\Users\\acer\\Downloads\\THIRUMALAI project.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.9494 bits/byte) | Sensitive patterns: phone_number, email_bulk | Keywords: ein, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.9494,
+    "patterns": [
+      "email_bulk",
+      "phone_number"
+    ],
+    "keywords": [
+      "ein",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664787354,
+    "timestamp": "2026-03-28T07:56:27.354568",
+    "file": "C:\\Users\\acer\\Downloads\\sowmiya (document).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.8801 bits/byte) | Keywords: pwd, cvv",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.8801,
+    "patterns": [],
+    "keywords": [
+      "pwd",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664784956,
+    "timestamp": "2026-03-28T07:56:24.956918",
+    "file": "C:\\Users\\acer\\Downloads\\project  final document correction jayalakshmi (2).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.989 bits/byte) | Sensitive patterns: phone_number | Keywords: pwd, ein, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.989,
+    "patterns": [
+      "phone_number"
+    ],
+    "keywords": [
+      "pwd",
+      "ein",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664782587,
+    "timestamp": "2026-03-28T07:56:22.587642",
+    "file": "C:\\Users\\acer\\Downloads\\project  final document correction jayalakshmi (2) (1).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.989 bits/byte) | Sensitive patterns: phone_number | Keywords: pwd, ein, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.989,
+    "patterns": [
+      "phone_number"
+    ],
+    "keywords": [
+      "pwd",
+      "ein",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664780087,
+    "timestamp": "2026-03-28T07:56:20.087709",
+    "file": "C:\\Users\\acer\\Downloads\\eniya frontpage.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.7707 bits/byte) | Sensitive patterns: phone_number | Keywords: pwd, ein, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.7707,
+    "patterns": [
+      "phone_number"
+    ],
+    "keywords": [
+      "pwd",
+      "ein",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664777769,
+    "timestamp": "2026-03-28T07:56:17.769498",
+    "file": "C:\\Users\\acer\\Downloads\\eniya frontpage (2).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.7657 bits/byte) | Sensitive patterns: phone_number | Keywords: ein, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.7657,
+    "patterns": [
+      "phone_number"
+    ],
+    "keywords": [
+      "ein",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664775443,
+    "timestamp": "2026-03-28T07:56:15.443202",
+    "file": "C:\\Users\\acer\\Downloads\\eniya frontpage (1).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.7678 bits/byte) | Sensitive patterns: phone_number | Keywords: ein, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.7678,
+    "patterns": [
+      "phone_number"
+    ],
+    "keywords": [
+      "ein",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664773115,
+    "timestamp": "2026-03-28T07:56:13.115307",
+    "file": "C:\\Users\\acer\\Downloads\\engproc-112-00032.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.6499 bits/byte) | Sensitive patterns: email_bulk | Keywords: pwd, ein, ssn",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.6499,
+    "patterns": [
+      "email_bulk",
+      "email_bulk"
+    ],
+    "keywords": [
+      "pwd",
+      "ein",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664770667,
+    "timestamp": "2026-03-28T07:56:10.667170",
+    "file": "C:\\Users\\acer\\Downloads\\ABSTRACT.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.9867 bits/byte) | Keywords: pwd, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.9867,
+    "patterns": [],
+    "keywords": [
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664768484,
+    "timestamp": "2026-03-28T07:56:08.484948",
+    "file": "C:\\Users\\acer\\Downloads\\ABSTRACT (2).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.9867 bits/byte) | Keywords: pwd, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.9867,
+    "patterns": [],
+    "keywords": [
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664766310,
+    "timestamp": "2026-03-28T07:56:06.310642",
+    "file": "C:\\Users\\acer\\Downloads\\ABSTRACT (1).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.9867 bits/byte) | Keywords: pwd, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.9867,
+    "patterns": [],
+    "keywords": [
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664764103,
+    "timestamp": "2026-03-28T07:56:04.103478",
+    "file": "C:\\Users\\acer\\Downloads\\4964 7230 8085 2661.txt",
+    "severity": "critical",
+    "summary": "Sensitive patterns: password_inline, aws_key, credit_card, connection_string | Keywords: do not share, cardholder, confidential, cvv",
+    "methods": [],
+    "entropy": 5.36,
+    "patterns": [
+      "credit_card",
+      "aws_key",
+      "password_inline",
+      "connection_string"
+    ],
+    "keywords": [
+      "do not share",
+      "cardholder",
+      "confidential",
+      "cvv",
+      "expiry",
+      "password"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664762007,
+    "timestamp": "2026-03-28T07:56:02.007191",
+    "file": "C:\\Users\\acer\\Downloads\\project  final document correction jayalakshmi (2) (1).docx",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.9985 bits/byte) | Sensitive patterns: email_bulk | Keywords: pwd, cvv, ssn",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.9985,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "pwd",
+      "cvv",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664759590,
+    "timestamp": "2026-03-28T07:55:59.590765",
+    "file": "C:\\Users\\acer\\Downloads\\vik.docx",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.997 bits/byte) | Sensitive patterns: email_bulk | Keywords: pwd, ein, ssn",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.997,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "pwd",
+      "ein",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664653124,
+    "timestamp": "2026-03-28T07:54:13.124322",
+    "file": "C:\\Users\\acer\\.ollama\\id_ed25519",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: private_key",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 5.4718,
+    "patterns": [
+      "private_key"
+    ],
+    "keywords": [],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774664636624,
+    "timestamp": "2026-03-28T07:53:56.624090",
+    "file": "C:\\Users\\acer\\Downloads\\dlp_system_final\\dlp_system\\dashboard\\dlp_dashboard.html",
+    "severity": "medium",
+    "summary": "Keywords: ssn, ein, sensitive, credit card",
+    "methods": [],
+    "entropy": 5.4724,
+    "patterns": [],
+    "keywords": [
+      "ssn",
+      "ein",
+      "sensitive",
+      "credit card"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774593496334,
+    "timestamp": "2026-03-27T12:08:16.334895",
+    "file": "C:\\Users\\acer\\AppData\\Local\\Programs\\Microsoft VS Code\\07ff9d6178\\resources\\app\\out\\vs\\editor\\common\\services\\editorWebWorkerMain.js",
+    "severity": "high",
+    "summary": "Encoded content (base64, hex) | Sensitive patterns: password_inline | Keywords: secret, sensitive, ein",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 5.5704,
+    "patterns": [
+      "password_inline"
+    ],
+    "keywords": [
+      "secret",
+      "sensitive",
+      "ein"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774593493274,
+    "timestamp": "2026-03-27T12:08:13.274320",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Keywords: ssn, cvv, ein, pwd",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0179,
+    "patterns": [],
+    "keywords": [
+      "ssn",
+      "cvv",
+      "ein",
+      "pwd",
+      "iban"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774590801625,
+    "timestamp": "2026-03-27T11:23:21.625385",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Keywords: ssn, cvv, ein, pwd",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0179,
+    "patterns": [],
+    "keywords": [
+      "ssn",
+      "cvv",
+      "ein",
+      "pwd",
+      "iban"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589938344,
+    "timestamp": "2026-03-27T11:08:58.344586",
+    "file": "C:\\Users\\acer\\Downloads\\dlp_system_final\\dlp_system\\README.md",
+    "severity": "critical",
+    "summary": "Encoded content (base64, hex) | Sensitive patterns: password_inline, email_bulk, aws_key | Keywords: api key, private_key, sensitive, expiry",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 5.2187,
+    "patterns": [
+      "email_bulk",
+      "email_bulk",
+      "aws_key",
+      "password_inline",
+      "password_inline"
+    ],
+    "keywords": [
+      "api key",
+      "private_key",
+      "sensitive",
+      "expiry",
+      "ssn",
+      "credit card",
+      "cvv",
+      "confidential",
+      "password",
+      "api_key"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589936251,
+    "timestamp": "2026-03-27T11:08:56.251875",
+    "file": "C:\\Users\\acer\\Downloads\\dlp_system_final\\dlp_system\\generate_test_files.py",
+    "severity": "critical",
+    "summary": "Encoded content (base64, hex) | Sensitive patterns: password_inline, private_key, email_bulk, aws_key | Keywords: expiry, private_key, do not share, secret",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 5.2179,
+    "patterns": [
+      "email_bulk",
+      "private_key",
+      "aws_key",
+      "password_inline"
+    ],
+    "keywords": [
+      "expiry",
+      "private_key",
+      "do not share",
+      "secret",
+      "credit card",
+      "cvv",
+      "confidential",
+      "password",
+      "cardholder"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589934174,
+    "timestamp": "2026-03-27T11:08:54.174726",
+    "file": "C:\\Users\\acer\\Downloads\\dlp_system_final\\dlp_system\\config.py",
+    "severity": "medium",
+    "summary": "Sensitive patterns: password_inline",
+    "methods": [],
+    "entropy": 4.7552,
+    "patterns": [
+      "password_inline"
+    ],
+    "keywords": [],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589932103,
+    "timestamp": "2026-03-27T11:08:52.103540",
+    "file": "C:\\Users\\acer\\Downloads\\dlp_system_final\\dlp_system\\.env.example",
+    "severity": "high",
+    "summary": "Sensitive patterns: password_inline, email_bulk | Keywords: password",
+    "methods": [],
+    "entropy": 5.3998,
+    "patterns": [
+      "email_bulk",
+      "email_bulk",
+      "password_inline"
+    ],
+    "keywords": [
+      "password"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589930012,
+    "timestamp": "2026-03-27T11:08:50.012492",
+    "file": "C:\\Users\\acer\\Downloads\\WEB APPLICATION.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.9325 bits/byte) | Keywords: cvv, ssn",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.9325,
+    "patterns": [],
+    "keywords": [
+      "cvv",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589927464,
+    "timestamp": "2026-03-27T11:08:47.464876",
+    "file": "C:\\Users\\acer\\Downloads\\THIRUMALAI project.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.9494 bits/byte) | Sensitive patterns: phone_number, email_bulk | Keywords: ein, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.9494,
+    "patterns": [
+      "email_bulk",
+      "phone_number"
+    ],
+    "keywords": [
+      "ein",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589924953,
+    "timestamp": "2026-03-27T11:08:44.953591",
+    "file": "C:\\Users\\acer\\Downloads\\sowmiya (document).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.8801 bits/byte) | Keywords: cvv, pwd",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.8801,
+    "patterns": [],
+    "keywords": [
+      "cvv",
+      "pwd"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589922259,
+    "timestamp": "2026-03-27T11:08:42.259142",
+    "file": "C:\\Users\\acer\\Downloads\\project  final document correction jayalakshmi (2).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.989 bits/byte) | Sensitive patterns: phone_number | Keywords: ein, cvv, pwd",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.989,
+    "patterns": [
+      "phone_number"
+    ],
+    "keywords": [
+      "ein",
+      "cvv",
+      "pwd"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589919745,
+    "timestamp": "2026-03-27T11:08:39.745309",
+    "file": "C:\\Users\\acer\\Downloads\\project  final document correction jayalakshmi (2) (1).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.989 bits/byte) | Sensitive patterns: phone_number | Keywords: ein, cvv, pwd",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.989,
+    "patterns": [
+      "phone_number"
+    ],
+    "keywords": [
+      "ein",
+      "cvv",
+      "pwd"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589917056,
+    "timestamp": "2026-03-27T11:08:37.056482",
+    "file": "C:\\Users\\acer\\Downloads\\eniya frontpage.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.7707 bits/byte) | Sensitive patterns: phone_number | Keywords: ein, pwd, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.7707,
+    "patterns": [
+      "phone_number"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589914632,
+    "timestamp": "2026-03-27T11:08:34.632313",
+    "file": "C:\\Users\\acer\\Downloads\\eniya frontpage (2).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.7657 bits/byte) | Sensitive patterns: phone_number | Keywords: ein, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.7657,
+    "patterns": [
+      "phone_number"
+    ],
+    "keywords": [
+      "ein",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589912210,
+    "timestamp": "2026-03-27T11:08:32.210627",
+    "file": "C:\\Users\\acer\\Downloads\\eniya frontpage (1).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.7678 bits/byte) | Sensitive patterns: phone_number | Keywords: ein, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.7678,
+    "patterns": [
+      "phone_number"
+    ],
+    "keywords": [
+      "ein",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589909786,
+    "timestamp": "2026-03-27T11:08:29.786821",
+    "file": "C:\\Users\\acer\\Downloads\\engproc-112-00032.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.6499 bits/byte) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.6499,
+    "patterns": [
+      "email_bulk",
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589907225,
+    "timestamp": "2026-03-27T11:08:27.225479",
+    "file": "C:\\Users\\acer\\Downloads\\ABSTRACT.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.9867 bits/byte) | Keywords: pwd, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.9867,
+    "patterns": [],
+    "keywords": [
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589905037,
+    "timestamp": "2026-03-27T11:08:25.037367",
+    "file": "C:\\Users\\acer\\Downloads\\ABSTRACT (2).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.9867 bits/byte) | Keywords: pwd, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.9867,
+    "patterns": [],
+    "keywords": [
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589902828,
+    "timestamp": "2026-03-27T11:08:22.828432",
+    "file": "C:\\Users\\acer\\Downloads\\ABSTRACT (1).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.9867 bits/byte) | Keywords: pwd, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.9867,
+    "patterns": [],
+    "keywords": [
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589900597,
+    "timestamp": "2026-03-27T11:08:20.597583",
+    "file": "C:\\Users\\acer\\Downloads\\4964 7230 8085 2661.txt",
+    "severity": "critical",
+    "summary": "Sensitive patterns: password_inline, credit_card, connection_string, aws_key | Keywords: expiry, do not share, cvv, confidential",
+    "methods": [],
+    "entropy": 5.36,
+    "patterns": [
+      "credit_card",
+      "aws_key",
+      "password_inline",
+      "connection_string"
+    ],
+    "keywords": [
+      "expiry",
+      "do not share",
+      "cvv",
+      "confidential",
+      "password",
+      "cardholder"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589898499,
+    "timestamp": "2026-03-27T11:08:18.499030",
+    "file": "C:\\Users\\acer\\Downloads\\project  final document correction jayalakshmi (2) (1).docx",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.9985 bits/byte) | Sensitive patterns: email_bulk | Keywords: cvv, pwd, ssn",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.9985,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "cvv",
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589895992,
+    "timestamp": "2026-03-27T11:08:15.992660",
+    "file": "C:\\Users\\acer\\Downloads\\vik.docx",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.997 bits/byte) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.997,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589771248,
+    "timestamp": "2026-03-27T11:06:11.248543",
+    "file": "C:\\Users\\acer\\AppData\\Local\\Programs\\Microsoft VS Code\\07ff9d6178\\resources\\app\\out\\vs\\editor\\common\\services\\editorWebWorkerMain.js",
+    "severity": "high",
+    "summary": "Encoded content (base64, hex) | Sensitive patterns: password_inline | Keywords: secret, sensitive, ein",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 5.5704,
+    "patterns": [
+      "password_inline"
+    ],
+    "keywords": [
+      "secret",
+      "sensitive",
+      "ein"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774589767855,
+    "timestamp": "2026-03-27T11:06:07.855136",
+    "file": "C:\\Users\\acer\\.ollama\\id_ed25519",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: private_key",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 5.4718,
+    "patterns": [
+      "private_key"
+    ],
+    "keywords": [],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774586978495,
+    "timestamp": "2026-03-27T10:19:38.495038",
+    "file": "C:\\Users\\acer\\OneDrive\\Documents\\HOME SHIELD AI-REAL TIME THREAT DEDECTION.odp",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.9965 bits/byte) | Sensitive patterns: email_bulk | Keywords: ein, cvv, pwd",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.9965,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "cvv",
+      "pwd"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774586117913,
+    "timestamp": "2026-03-27T10:05:17.913524",
+    "file": "C:\\Users\\acer\\.ollama\\id_ed25519",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: private_key",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 5.4718,
+    "patterns": [
+      "private_key"
+    ],
+    "keywords": [],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774585240321,
+    "timestamp": "2026-03-27T09:50:40.321920",
+    "file": "C:\\Users\\acer\\AppData\\Local\\Programs\\Microsoft VS Code\\07ff9d6178\\resources\\app\\extensions\\php\\syntaxes\\php.tmLanguage.json",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | Keywords: passwd, sensitive, private_key, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 5.4906,
+    "patterns": [],
+    "keywords": [
+      "passwd",
+      "sensitive",
+      "private_key",
+      "ssn",
+      "restricted",
+      "ein",
+      "pwd",
+      "password"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774585232645,
+    "timestamp": "2026-03-27T09:50:32.645591",
+    "file": "C:\\Users\\acer\\AppData\\Local\\Programs\\Microsoft VS Code\\07ff9d6178\\resources\\app\\extensions\\sql\\syntaxes\\sql.tmLanguage.json",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | Keywords: expiry, sensitive, restricted, secret",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 4.928,
+    "patterns": [],
+    "keywords": [
+      "expiry",
+      "sensitive",
+      "restricted",
+      "secret",
+      "pwd",
+      "password",
+      "passphrase"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774584915537,
+    "timestamp": "2026-03-27T09:45:15.537675",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Keywords: ssn, cvv, ein, pwd",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0179,
+    "patterns": [],
+    "keywords": [
+      "ssn",
+      "cvv",
+      "ein",
+      "pwd",
+      "iban"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774584792372,
+    "timestamp": "2026-03-27T09:43:12.372275",
+    "file": "C:\\Users\\acer\\Downloads\\dlp_system_final\\dlp_system\\dashboard\\dlp_dashboard.html",
+    "severity": "medium",
+    "summary": "Keywords: credit card, sensitive, ssn, ein",
+    "methods": [],
+    "entropy": 5.4724,
+    "patterns": [],
+    "keywords": [
+      "credit card",
+      "sensitive",
+      "ssn",
+      "ein"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774539611476,
+    "timestamp": "2026-03-26T21:10:11.476724",
+    "file": "C:\\Users\\acer\\Downloads\\dlp_system_final\\dlp_system\\dashboard\\dlp_dashboard.html",
+    "severity": "medium",
+    "summary": "Keywords: ssn, ein, credit card, sensitive",
+    "methods": [],
+    "entropy": 5.4724,
+    "patterns": [],
+    "keywords": [
+      "ssn",
+      "ein",
+      "credit card",
+      "sensitive"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774539236204,
+    "timestamp": "2026-03-26T21:03:56.204799",
+    "file": "C:\\Users\\acer\\Downloads\\dlp_system_final\\dlp_system\\dashboard\\dlp_dashboard.html",
+    "severity": "medium",
+    "summary": "Keywords: ssn, ein, credit card, sensitive",
+    "methods": [],
+    "entropy": 5.4724,
+    "patterns": [],
+    "keywords": [
+      "ssn",
+      "ein",
+      "credit card",
+      "sensitive"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774507988683,
+    "timestamp": "2026-03-26T12:23:08.683300",
+    "file": "C:\\Users\\acer\\.ollama\\id_ed25519",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: private_key",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 5.4718,
+    "patterns": [
+      "private_key"
+    ],
+    "keywords": [],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774507980103,
+    "timestamp": "2026-03-26T12:23:00.103923",
+    "file": "C:\\Users\\acer\\.ollama\\id_ed25519",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: private_key",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 5.4718,
+    "patterns": [
+      "private_key"
+    ],
+    "keywords": [],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774507971351,
+    "timestamp": "2026-03-26T12:22:51.351378",
+    "file": "C:\\Users\\acer\\.ollama\\id_ed25519",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: private_key",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 5.4718,
+    "patterns": [
+      "private_key"
+    ],
+    "keywords": [],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "404 Client Error: Not Found for url: http://localhost:11434/api/chat",
+    "llm_cats": []
+  },
+  {
+    "id": 1774505341121,
+    "timestamp": "2026-03-26T11:39:01.121373",
+    "file": "C:\\Users\\acer\\Downloads\\dlp_system_final\\dlp_system\\dashboard\\dlp_dashboard.html",
+    "severity": "medium",
+    "summary": "Keywords: sensitive, ein, credit card, ssn",
+    "methods": [],
+    "entropy": 5.4724,
+    "patterns": [],
+    "keywords": [
+      "sensitive",
+      "ein",
+      "credit card",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774370393644,
+    "timestamp": "2026-03-24T22:09:53.644631",
+    "file": "C:\\Users\\acer\\Downloads\\dlp_system_final\\dlp_system\\dashboard\\dlp_dashboard.html",
+    "severity": "medium",
+    "summary": "Keywords: credit card, sensitive, ein, ssn",
+    "methods": [],
+    "entropy": 5.4724,
+    "patterns": [],
+    "keywords": [
+      "credit card",
+      "sensitive",
+      "ein",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774333092301,
+    "timestamp": "2026-03-24T11:48:12.301449",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774333080360,
+    "timestamp": "2026-03-24T11:48:00.360072",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774333065369,
+    "timestamp": "2026-03-24T11:47:45.369894",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774333037093,
+    "timestamp": "2026-03-24T11:47:17.093161",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774333006592,
+    "timestamp": "2026-03-24T11:46:46.592025",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332993489,
+    "timestamp": "2026-03-24T11:46:33.489029",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332967580,
+    "timestamp": "2026-03-24T11:46:07.580540",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332955807,
+    "timestamp": "2026-03-24T11:45:55.807904",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332915750,
+    "timestamp": "2026-03-24T11:45:15.750039",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332904660,
+    "timestamp": "2026-03-24T11:45:04.660530",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332716912,
+    "timestamp": "2026-03-24T11:41:56.912197",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332157720,
+    "timestamp": "2026-03-24T11:32:37.720349",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332105144,
+    "timestamp": "2026-03-24T11:31:45.144682",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332093955,
+    "timestamp": "2026-03-24T11:31:33.955824",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332077287,
+    "timestamp": "2026-03-24T11:31:17.287761",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332063469,
+    "timestamp": "2026-03-24T11:31:03.469223",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332051156,
+    "timestamp": "2026-03-24T11:30:51.156601",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332021367,
+    "timestamp": "2026-03-24T11:30:21.367883",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774332007507,
+    "timestamp": "2026-03-24T11:30:07.507860",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331988618,
+    "timestamp": "2026-03-24T11:29:48.618478",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331967164,
+    "timestamp": "2026-03-24T11:29:27.164616",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331925769,
+    "timestamp": "2026-03-24T11:28:45.769728",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331914225,
+    "timestamp": "2026-03-24T11:28:34.225274",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331901839,
+    "timestamp": "2026-03-24T11:28:21.839137",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331889561,
+    "timestamp": "2026-03-24T11:28:09.561702",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331877565,
+    "timestamp": "2026-03-24T11:27:57.565415",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331866813,
+    "timestamp": "2026-03-24T11:27:46.813544",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331853822,
+    "timestamp": "2026-03-24T11:27:33.822735",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331836094,
+    "timestamp": "2026-03-24T11:27:16.094363",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331815586,
+    "timestamp": "2026-03-24T11:26:55.586626",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331791300,
+    "timestamp": "2026-03-24T11:26:31.300793",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331770284,
+    "timestamp": "2026-03-24T11:26:10.284214",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331580640,
+    "timestamp": "2026-03-24T11:23:00.640712",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331411903,
+    "timestamp": "2026-03-24T11:20:11.903228",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331397897,
+    "timestamp": "2026-03-24T11:19:57.897287",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331338603,
+    "timestamp": "2026-03-24T11:18:58.603559",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331199286,
+    "timestamp": "2026-03-24T11:16:39.286681",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331171430,
+    "timestamp": "2026-03-24T11:16:11.430429",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331160067,
+    "timestamp": "2026-03-24T11:16:00.067769",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331130594,
+    "timestamp": "2026-03-24T11:15:30.594194",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331119148,
+    "timestamp": "2026-03-24T11:15:19.148620",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331107340,
+    "timestamp": "2026-03-24T11:15:07.340976",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331096269,
+    "timestamp": "2026-03-24T11:14:56.269398",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331084598,
+    "timestamp": "2026-03-24T11:14:44.598480",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331070978,
+    "timestamp": "2026-03-24T11:14:30.978153",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331059201,
+    "timestamp": "2026-03-24T11:14:19.201501",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331047227,
+    "timestamp": "2026-03-24T11:14:07.227734",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331034879,
+    "timestamp": "2026-03-24T11:13:54.879199",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774331022794,
+    "timestamp": "2026-03-24T11:13:42.794502",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330998286,
+    "timestamp": "2026-03-24T11:13:18.286725",
+    "file": "C:\\Users\\acer\\Downloads\\THIRUMALAI project.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.9494 bits/byte) | Sensitive patterns: email_bulk, phone_number | Keywords: ein, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.9494,
+    "patterns": [
+      "email_bulk",
+      "phone_number"
+    ],
+    "keywords": [
+      "ein",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330987654,
+    "timestamp": "2026-03-24T11:13:07.654751",
+    "file": "C:\\Users\\acer\\Downloads\\sowmiya (document).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.8801 bits/byte) | Keywords: pwd, cvv",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.8801,
+    "patterns": [],
+    "keywords": [
+      "pwd",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330978313,
+    "timestamp": "2026-03-24T11:12:58.313983",
+    "file": "C:\\Users\\acer\\Downloads\\project  final document correction jayalakshmi (2).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.989 bits/byte) | Sensitive patterns: phone_number | Keywords: ein, pwd, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.989,
+    "patterns": [
+      "phone_number"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330969142,
+    "timestamp": "2026-03-24T11:12:49.142672",
+    "file": "C:\\Users\\acer\\Downloads\\project  final document correction jayalakshmi (2) (1).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.989 bits/byte) | Sensitive patterns: phone_number | Keywords: ein, pwd, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.989,
+    "patterns": [
+      "phone_number"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330958339,
+    "timestamp": "2026-03-24T11:12:38.339601",
+    "file": "C:\\Users\\acer\\Downloads\\engproc-112-00032.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | High entropy (7.6499 bits/byte) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 7.6499,
+    "patterns": [
+      "email_bulk",
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330948313,
+    "timestamp": "2026-03-24T11:12:28.313872",
+    "file": "C:\\Users\\acer\\Downloads\\ABSTRACT.pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.9867 bits/byte) | Keywords: pwd, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.9867,
+    "patterns": [],
+    "keywords": [
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330938475,
+    "timestamp": "2026-03-24T11:12:18.475865",
+    "file": "C:\\Users\\acer\\Downloads\\ABSTRACT (2).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.9867 bits/byte) | Keywords: pwd, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.9867,
+    "patterns": [],
+    "keywords": [
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330928443,
+    "timestamp": "2026-03-24T11:12:08.443779",
+    "file": "C:\\Users\\acer\\Downloads\\ABSTRACT (1).pdf",
+    "severity": "medium",
+    "summary": "Encoded content (base64, hex) | High entropy (7.9867 bits/byte) | Keywords: pwd, ssn",
+    "methods": [
+      "base64",
+      "hex"
+    ],
+    "entropy": 7.9867,
+    "patterns": [],
+    "keywords": [
+      "pwd",
+      "ssn"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330917286,
+    "timestamp": "2026-03-24T11:11:57.286817",
+    "file": "C:\\Users\\acer\\Downloads\\4964 7230 8085 2661.txt",
+    "severity": "critical",
+    "summary": "Sensitive patterns: password_inline, credit_card, aws_key, connection_string | Keywords: do not share, cvv, password, expiry",
+    "methods": [],
+    "entropy": 5.36,
+    "patterns": [
+      "credit_card",
+      "aws_key",
+      "password_inline",
+      "connection_string"
+    ],
+    "keywords": [
+      "do not share",
+      "cvv",
+      "password",
+      "expiry",
+      "confidential",
+      "cardholder"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330906737,
+    "timestamp": "2026-03-24T11:11:46.737472",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330894351,
+    "timestamp": "2026-03-24T11:11:34.351937",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.018,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330879398,
+    "timestamp": "2026-03-24T11:11:19.398644",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330835883,
+    "timestamp": "2026-03-24T11:10:35.883284",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330451825,
+    "timestamp": "2026-03-24T11:04:11.825949",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330435694,
+    "timestamp": "2026-03-24T11:03:55.694682",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330335978,
+    "timestamp": "2026-03-24T11:02:15.978330",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330153091,
+    "timestamp": "2026-03-24T10:59:13.091475",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330132777,
+    "timestamp": "2026-03-24T10:58:52.777376",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330120439,
+    "timestamp": "2026-03-24T10:58:40.439407",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330108465,
+    "timestamp": "2026-03-24T10:58:28.465549",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774330096676,
+    "timestamp": "2026-03-24T10:58:16.676236",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329855422,
+    "timestamp": "2026-03-24T10:54:15.422839",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329838636,
+    "timestamp": "2026-03-24T10:53:58.636986",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329826387,
+    "timestamp": "2026-03-24T10:53:46.387876",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329798392,
+    "timestamp": "2026-03-24T10:53:18.392878",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329785911,
+    "timestamp": "2026-03-24T10:53:05.911514",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329729791,
+    "timestamp": "2026-03-24T10:52:09.791571",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329716991,
+    "timestamp": "2026-03-24T10:51:56.991624",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329681055,
+    "timestamp": "2026-03-24T10:51:21.055324",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329669578,
+    "timestamp": "2026-03-24T10:51:09.578549",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329656266,
+    "timestamp": "2026-03-24T10:50:56.266575",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329644391,
+    "timestamp": "2026-03-24T10:50:44.391291",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329628209,
+    "timestamp": "2026-03-24T10:50:28.209991",
+    "file": "C:\\Users\\acer\\Downloads\\dlp_system_final\\dlp_system\\core\\llm_analyzer.py",
+    "severity": "medium",
+    "summary": "Keywords: secret, sensitive, password, confidential",
+    "methods": [],
+    "entropy": 4.618,
+    "patterns": [],
+    "keywords": [
+      "secret",
+      "sensitive",
+      "password",
+      "confidential"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329617874,
+    "timestamp": "2026-03-24T10:50:17.874772",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329577055,
+    "timestamp": "2026-03-24T10:49:37.055061",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329564926,
+    "timestamp": "2026-03-24T10:49:24.926952",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329528018,
+    "timestamp": "2026-03-24T10:48:48.018153",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329514245,
+    "timestamp": "2026-03-24T10:48:34.245090",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329501752,
+    "timestamp": "2026-03-24T10:48:21.752487",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329489056,
+    "timestamp": "2026-03-24T10:48:09.056651",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329477374,
+    "timestamp": "2026-03-24T10:47:57.374947",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329465807,
+    "timestamp": "2026-03-24T10:47:45.807640",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329452843,
+    "timestamp": "2026-03-24T10:47:32.843737",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329439390,
+    "timestamp": "2026-03-24T10:47:19.390964",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329426389,
+    "timestamp": "2026-03-24T10:47:06.389686",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329412867,
+    "timestamp": "2026-03-24T10:46:52.867140",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329399597,
+    "timestamp": "2026-03-24T10:46:39.597727",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329385729,
+    "timestamp": "2026-03-24T10:46:25.729543",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329373034,
+    "timestamp": "2026-03-24T10:46:13.034405",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329361874,
+    "timestamp": "2026-03-24T10:46:01.874602",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329349994,
+    "timestamp": "2026-03-24T10:45:49.994918",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329337236,
+    "timestamp": "2026-03-24T10:45:37.236785",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329325371,
+    "timestamp": "2026-03-24T10:45:25.371616",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329312933,
+    "timestamp": "2026-03-24T10:45:12.933910",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329299005,
+    "timestamp": "2026-03-24T10:44:59.005905",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329286819,
+    "timestamp": "2026-03-24T10:44:46.819312",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329274123,
+    "timestamp": "2026-03-24T10:44:34.123359",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329260501,
+    "timestamp": "2026-03-24T10:44:20.501580",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329247740,
+    "timestamp": "2026-03-24T10:44:07.740709",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329235394,
+    "timestamp": "2026-03-24T10:43:55.394179",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329223471,
+    "timestamp": "2026-03-24T10:43:43.471675",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329211769,
+    "timestamp": "2026-03-24T10:43:31.769613",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329200088,
+    "timestamp": "2026-03-24T10:43:20.088569",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329188210,
+    "timestamp": "2026-03-24T10:43:08.210067",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329175619,
+    "timestamp": "2026-03-24T10:42:55.619032",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329163775,
+    "timestamp": "2026-03-24T10:42:43.775294",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329142951,
+    "timestamp": "2026-03-24T10:42:22.951699",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329129434,
+    "timestamp": "2026-03-24T10:42:09.434183",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329117672,
+    "timestamp": "2026-03-24T10:41:57.672425",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329104150,
+    "timestamp": "2026-03-24T10:41:44.150050",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329091954,
+    "timestamp": "2026-03-24T10:41:31.954720",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329079759,
+    "timestamp": "2026-03-24T10:41:19.759578",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329067275,
+    "timestamp": "2026-03-24T10:41:07.275509",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329055296,
+    "timestamp": "2026-03-24T10:40:55.296595",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329042230,
+    "timestamp": "2026-03-24T10:40:42.230300",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329029494,
+    "timestamp": "2026-03-24T10:40:29.494476",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329016598,
+    "timestamp": "2026-03-24T10:40:16.598107",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774329003787,
+    "timestamp": "2026-03-24T10:40:03.787225",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328966721,
+    "timestamp": "2026-03-24T10:39:26.721031",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328954434,
+    "timestamp": "2026-03-24T10:39:14.434630",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328897300,
+    "timestamp": "2026-03-24T10:38:17.300155",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328875457,
+    "timestamp": "2026-03-24T10:37:55.457020",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328861663,
+    "timestamp": "2026-03-24T10:37:41.663704",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328811694,
+    "timestamp": "2026-03-24T10:36:51.694012",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328797262,
+    "timestamp": "2026-03-24T10:36:37.263003",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328312913,
+    "timestamp": "2026-03-24T10:28:32.913979",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328218168,
+    "timestamp": "2026-03-24T10:26:58.168481",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328206960,
+    "timestamp": "2026-03-24T10:26:46.960904",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328195509,
+    "timestamp": "2026-03-24T10:26:35.509755",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328069316,
+    "timestamp": "2026-03-24T10:24:29.316919",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328056155,
+    "timestamp": "2026-03-24T10:24:16.155065",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328030395,
+    "timestamp": "2026-03-24T10:23:50.395462",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328020469,
+    "timestamp": "2026-03-24T10:23:40.469199",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774328007665,
+    "timestamp": "2026-03-24T10:23:27.665364",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774327994668,
+    "timestamp": "2026-03-24T10:23:14.668994",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  },
+  {
+    "id": 1774327980471,
+    "timestamp": "2026-03-24T10:23:00.471616",
+    "file": "C:\\Users\\acer\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+    "severity": "medium",
+    "summary": "Encoded content (base64) | Sensitive patterns: email_bulk | Keywords: ein, pwd, ssn, cvv",
+    "methods": [
+      "base64"
+    ],
+    "entropy": 6.0181,
+    "patterns": [
+      "email_bulk"
+    ],
+    "keywords": [
+      "ein",
+      "pwd",
+      "ssn",
+      "cvv"
+    ],
+    "llm_sensitive": false,
+    "llm_conf": 0.0,
+    "llm_reason": "Ollama not reachable — LLM analysis skipped",
+    "llm_cats": []
+  }
+]

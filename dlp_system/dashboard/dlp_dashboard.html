@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DLP Shield — Live Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.5/socket.io.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#080b0f;--panel:#0d1117;--panel2:#111820;--border:#1c2a38;--border2:#243344;
+    --accent:#00d4ff;--accent2:#0099cc;--green:#00ff88;--yellow:#ffd700;
+    --orange:#ff8c00;--red:#ff3355;--critical:#ff0055;--text:#c8d8e8;--muted:#4a6070;--dim:#2a3a4a;
+    --font-mono:'Share Tech Mono',monospace;--font-head:'Rajdhani',sans-serif;--font-data:'Space Mono',monospace;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:var(--font-head);min-height:100vh;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,212,255,0.012) 2px,rgba(0,212,255,0.012) 4px);pointer-events:none;z-index:9999}
+  body::after{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(0,212,255,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,0.04) 1px,transparent 1px);background-size:40px 40px;pointer-events:none;z-index:0}
+  .app{position:relative;z-index:1;display:flex;flex-direction:column;min-height:100vh}
+
+  /* HEADER */
+  header{display:flex;align-items:center;justify-content:space-between;padding:14px 28px;border-bottom:1px solid var(--border);background:rgba(8,11,15,0.95);backdrop-filter:blur(8px);position:sticky;top:0;z-index:100}
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo-text{font-family:var(--font-head);font-size:22px;font-weight:700;letter-spacing:3px;color:var(--accent);text-shadow:0 0 20px rgba(0,212,255,0.4)}
+  .logo-sub{font-family:var(--font-mono);font-size:10px;color:var(--muted);letter-spacing:2px;margin-top:1px}
+  .header-right{display:flex;align-items:center;gap:20px}
+  .conn-badge{display:flex;align-items:center;gap:7px;font-family:var(--font-mono);font-size:11px;letter-spacing:1px;padding:5px 12px;border-radius:2px;border:1px solid;transition:all .3s}
+  .conn-badge.live{color:var(--green);background:rgba(0,255,136,0.07);border-color:rgba(0,255,136,0.2)}
+  .conn-badge.offline{color:var(--red);background:rgba(255,51,85,0.07);border-color:rgba(255,51,85,0.2)}
+  .conn-dot{width:6px;height:6px;border-radius:50%;animation:pulse-dot 2s ease-in-out infinite}
+  .conn-badge.live .conn-dot{background:var(--green);box-shadow:0 0 6px var(--green)}
+  .conn-badge.offline .conn-dot{background:var(--red);animation:none}
+  @keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:0.4}}
+  .header-clock{font-family:var(--font-mono);font-size:12px;color:var(--muted);letter-spacing:1px}
+
+  /* LAYOUT */
+  main{flex:1;padding:20px 28px;display:grid;grid-template-columns:250px 1fr;grid-template-rows:auto auto 1fr;gap:14px}
+
+  /* PANEL */
+  .panel{background:var(--panel);border:1px solid var(--border);border-radius:2px;position:relative;overflow:hidden}
+  .panel::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:0.35}
+  .panel-title{font-family:var(--font-mono);font-size:10px;letter-spacing:2px;color:var(--muted);text-transform:uppercase;padding:11px 16px 8px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+  .panel-title-l{display:flex;align-items:center;gap:8px}
+  .panel-title-l::before{content:'';width:3px;height:3px;background:var(--accent);border-radius:50%;box-shadow:0 0 6px var(--accent)}
+
+  /* STAT CARDS */
+  .stats-row{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  .stat-card{background:var(--panel);border:1px solid var(--border);border-radius:2px;padding:14px 16px;position:relative;overflow:hidden;cursor:default;transition:border-color .2s}
+  .stat-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px}
+  .stat-card.c-green::after{background:var(--green)}.stat-card.c-yellow::after{background:var(--yellow)}
+  .stat-card.c-orange::after{background:var(--orange)}.stat-card.c-red::after{background:var(--red)}
+  .stat-card.c-accent::after{background:var(--accent)}
+  .stat-label{font-family:var(--font-mono);font-size:9px;letter-spacing:2px;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
+  .stat-value{font-family:var(--font-data);font-size:30px;font-weight:700;line-height:1;margin-bottom:4px;transition:all .3s}
+  .stat-card.c-green .stat-value{color:var(--green)}.stat-card.c-yellow .stat-value{color:var(--yellow)}
+  .stat-card.c-orange .stat-value{color:var(--orange)}.stat-card.c-red .stat-value{color:var(--red)}
+  .stat-card.c-accent .stat-value{color:var(--accent)}
+  .stat-sub{font-family:var(--font-mono);font-size:9px;color:var(--muted)}
+
+  /* SIDEBAR */
+  .sidebar{grid-column:1;grid-row:2/4;display:flex;flex-direction:column;gap:12px}
+  .sys-item{display:flex;justify-content:space-between;align-items:center;padding:9px 16px;border-bottom:1px solid var(--border);font-size:13px;font-weight:500}
+  .sys-item:last-child{border-bottom:none}
+  .sys-badge{font-family:var(--font-mono);font-size:9px;letter-spacing:1px;padding:3px 8px;border-radius:1px}
+  .badge-ok{background:rgba(0,255,136,0.1);color:var(--green);border:1px solid rgba(0,255,136,0.3)}
+  .badge-warn{background:rgba(255,215,0,0.1);color:var(--yellow);border:1px solid rgba(255,215,0,0.3)}
+  .badge-err{background:rgba(255,51,85,0.1);color:var(--red);border:1px solid rgba(255,51,85,0.3)}
+  .det-item{padding:9px 16px;border-bottom:1px solid var(--border)}.det-item:last-child{border-bottom:none}
+  .det-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:5px}
+  .det-name{font-size:12px;font-weight:600;letter-spacing:.3px}
+  .det-count{font-family:var(--font-mono);font-size:12px;color:var(--accent)}
+  .bar-track{height:3px;background:var(--dim);border-radius:1px;overflow:hidden}
+  .bar-fill{height:100%;border-radius:1px;transition:width 0.8s ease}
+
+  /* CONTENT */
+  .content{grid-column:2;grid-row:2/4;display:flex;flex-direction:column;gap:12px}
+  .charts-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+  .sparkline-wrap,.donut-wrap,.gauge-wrap{padding:12px 16px 14px}
+  .spark-value{font-family:var(--font-data);font-size:22px;font-weight:700;color:var(--accent);margin-bottom:3px}
+  .spark-label{font-family:var(--font-mono);font-size:9px;letter-spacing:1px;color:var(--muted);margin-bottom:10px;text-transform:uppercase}
+  canvas{display:block}
+  .donut-chart{display:flex;align-items:center;gap:14px;padding-top:8px}
+  .donut-legend{flex:1;display:flex;flex-direction:column;gap:7px}
+  .legend-row{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:600}
+  .legend-dot{width:8px;height:8px;border-radius:1px;flex-shrink:0}
+  .legend-pct{margin-left:auto;font-family:var(--font-mono);font-size:10px;color:var(--muted)}
+  .gauge-wrap{display:flex;flex-direction:column;align-items:center}
+  .gauge-value{font-family:var(--font-data);font-size:26px;font-weight:700;color:var(--orange);margin-top:-6px}
+  .gauge-sub{font-family:var(--font-mono);font-size:9px;letter-spacing:1px;color:var(--muted);margin-top:2px}
+
+  /* ALERT FEED */
+  .alert-feed{flex:1;overflow:hidden;display:flex;flex-direction:column}
+  .feed-body{flex:1;overflow-y:auto;padding:4px 0}
+  .feed-body::-webkit-scrollbar{width:3px}
+  .feed-body::-webkit-scrollbar-thumb{background:var(--border2);border-radius:2px}
+  .alert-row{display:grid;grid-template-columns:78px 70px 150px 1fr 110px 86px;align-items:center;padding:9px 16px;border-bottom:1px solid var(--border);font-size:12px;cursor:pointer;transition:background .15s}
+  .alert-row:hover{background:rgba(0,212,255,0.04)}
+  @keyframes slideIn{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:translateX(0)}}
+  .alert-row.new{animation:slideIn .3s ease,flashRow .8s ease}
+  @keyframes flashRow{0%{background:rgba(0,212,255,0.15)}100%{background:transparent}}
+  .alert-time{font-family:var(--font-mono);font-size:10px;color:var(--muted)}
+  .sev-badge{display:inline-block;font-family:var(--font-mono);font-size:9px;letter-spacing:1px;padding:2px 6px;border-radius:1px;text-align:center}
+  .sev-critical{background:rgba(255,0,85,0.15);color:var(--critical);border:1px solid rgba(255,0,85,0.4)}
+  .sev-high{background:rgba(255,51,85,0.12);color:var(--red);border:1px solid rgba(255,51,85,0.3)}
+  .sev-medium{background:rgba(255,140,0,0.12);color:var(--orange);border:1px solid rgba(255,140,0,0.3)}
+  .sev-low{background:rgba(255,215,0,0.1);color:var(--yellow);border:1px solid rgba(255,215,0,0.3)}
+  .alert-file{font-family:var(--font-mono);font-size:10px;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:10px}
+  .alert-summary{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:10px}
+  .alert-method{font-family:var(--font-mono);font-size:9px;color:var(--accent2);letter-spacing:.5px}
+  .alert-entropy{font-family:var(--font-mono);font-size:10px;text-align:right}
+  .ent-ok{color:var(--green)}.ent-warn{color:var(--orange)}.ent-high{color:var(--red)}
+  .feed-header{display:grid;grid-template-columns:78px 70px 150px 1fr 110px 86px;padding:7px 16px;border-bottom:1px solid var(--border2);font-family:var(--font-mono);font-size:9px;letter-spacing:1px;color:var(--muted);text-transform:uppercase}
+  .controls{display:flex;gap:8px;padding:9px 16px;border-bottom:1px solid var(--border);align-items:center}
+  .ctrl-btn{font-family:var(--font-mono);font-size:9px;letter-spacing:1px;padding:4px 10px;border-radius:1px;border:1px solid var(--border2);background:transparent;color:var(--muted);cursor:pointer;transition:all .15s;text-transform:uppercase}
+  .ctrl-btn:hover,.ctrl-btn.active{border-color:var(--accent);color:var(--accent);background:rgba(0,212,255,0.06)}
+  .ctrl-sep{flex:1}
+  .live-ind{display:flex;align-items:center;gap:6px;font-family:var(--font-mono);font-size:9px;letter-spacing:1px;color:var(--green)}
+  .live-dot{width:5px;height:5px;border-radius:50%;background:var(--green);animation:pulse-dot 1.5s ease-in-out infinite}
+  .empty-feed{padding:40px;text-align:center;font-family:var(--font-mono);font-size:11px;color:var(--muted);letter-spacing:1px}
+
+  /* MODAL */
+  .modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:1000;align-items:center;justify-content:center;backdrop-filter:blur(4px)}
+  .modal-overlay.open{display:flex}
+  .modal{background:var(--panel);border:1px solid var(--border2);border-radius:2px;width:580px;max-height:80vh;overflow-y:auto;position:relative}
+  .modal::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+  .modal-header{padding:16px 20px 12px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+  .modal-title{font-family:var(--font-head);font-size:16px;font-weight:700;letter-spacing:1px;color:var(--accent)}
+  .modal-close{font-family:var(--font-mono);font-size:14px;color:var(--muted);cursor:pointer;background:none;border:none;line-height:1;padding:4px;transition:color .15s}
+  .modal-close:hover{color:var(--text)}
+  .modal-body{padding:16px 20px}
+  .detail-row{display:flex;gap:12px;margin-bottom:12px;align-items:flex-start}
+  .detail-key{font-family:var(--font-mono);font-size:9px;letter-spacing:1px;color:var(--muted);text-transform:uppercase;width:100px;flex-shrink:0;padding-top:2px}
+  .detail-val{font-family:var(--font-mono);font-size:11px;color:var(--text);flex:1;word-break:break-all;line-height:1.6}
+  .detail-divider{border:none;border-top:1px solid var(--border);margin:12px 0}
+  .violation-block{background:#0a1520;border:1px solid var(--border2);border-left:3px solid var(--red);border-radius:2px;padding:10px 12px;margin-bottom:8px}
+  .violation-type{font-family:var(--font-mono);font-size:9px;letter-spacing:1px;color:var(--red);text-transform:uppercase;margin-bottom:5px}
+  .violation-match{font-family:var(--font-mono);font-size:11px;color:var(--yellow);word-break:break-all;margin-bottom:5px;background:rgba(255,215,0,0.06);padding:3px 6px;border-radius:1px}
+  .violation-context{font-family:var(--font-mono);font-size:10px;color:var(--muted);line-height:1.6;word-break:break-all}
+  .decoded-block{background:#0a1a10;border:1px solid var(--border2);border-left:3px solid var(--accent);border-radius:2px;padding:10px 12px;margin-bottom:8px}
+  .decoded-method{font-family:var(--font-mono);font-size:9px;letter-spacing:1px;color:var(--accent);text-transform:uppercase;margin-bottom:5px}
+  .decoded-snippet{font-family:var(--font-mono);font-size:10px;color:var(--text);line-height:1.6;word-break:break-all;white-space:pre-wrap}
+  .section-label{font-family:var(--font-mono);font-size:9px;letter-spacing:2px;color:var(--muted);text-transform:uppercase;margin:14px 0 8px;padding-bottom:5px;border-bottom:1px solid var(--border)}
+  .risk-meter{height:4px;background:var(--dim);border-radius:2px;overflow:hidden;margin-top:6px}
+  .risk-fill{height:100%;border-radius:2px;transition:width .5s ease}
+
+  /* FOOTER */
+  footer{padding:9px 28px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;font-family:var(--font-mono);font-size:9px;color:var(--muted);letter-spacing:1px}
+  .footer-right{display:flex;gap:20px}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}.caret{display:inline-block;animation:blink 1s step-end infinite;color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="app">
+
+<header>
+  <div class="logo">
+    <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+      <polygon points="18,2 34,10 34,26 18,34 2,26 2,10" stroke="#00d4ff" stroke-width="1.5" fill="rgba(0,212,255,0.06)"/>
+      <polygon points="18,8 28,13 28,23 18,28 8,23 8,13" stroke="#00d4ff" stroke-width="1" fill="rgba(0,212,255,0.1)" opacity="0.6"/>
+      <circle cx="18" cy="18" r="4" fill="#00d4ff" opacity="0.9"/>
+    </svg>
+    <div>
+      <div class="logo-text">DLP SHIELD</div>
+      <div class="logo-sub">SYSTEM-WIDE MONITORING</div>
+    </div>
+  </div>
+  <div class="header-right">
+    <div class="conn-badge offline" id="conn-badge">
+      <div class="conn-dot"></div>
+      <span id="conn-text">CONNECTING...</span>
+    </div>
+    <div class="header-clock" id="clock">--:--:--</div>
+  </div>
+</header>
+
+<main>
+  <!-- STAT CARDS -->
+  <div class="stats-row">
+    <div class="stat-card c-accent"><div class="stat-label">Files Scanned</div><div class="stat-value" id="s-total">0</div><div class="stat-sub">system-wide</div></div>
+    <div class="stat-card c-red"><div class="stat-label">Threats Detected</div><div class="stat-value" id="s-threats">0</div><div class="stat-sub" id="s-threats-sub">all severities</div></div>
+    <div class="stat-card c-orange"><div class="stat-label">High Entropy Files</div><div class="stat-value" id="s-entropy">0</div><div class="stat-sub">encrypted / compressed</div></div>
+    <div class="stat-card c-yellow"><div class="stat-label">Encoded Payloads</div><div class="stat-value" id="s-encoded">0</div><div class="stat-sub">b64 · hex · url</div></div>
+    <div class="stat-card c-green"><div class="stat-label">Clean Files</div><div class="stat-value" id="s-clean">0</div><div class="stat-sub">no threats found</div></div>
+  </div>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="panel">
+      <div class="panel-title"><div class="panel-title-l">System Status</div></div>
+      <div class="sys-item"><span>File Monitor</span><span class="sys-badge badge-ok" id="st-monitor">ACTIVE</span></div>
+      <div class="sys-item"><span>Ollama LLM</span><span class="sys-badge badge-warn" id="st-llm">CHECKING</span></div>
+      <div class="sys-item"><span>Pattern Engine</span><span class="sys-badge badge-ok">RUNNING</span></div>
+      <div class="sys-item"><span>Web Server</span><span class="sys-badge badge-ok">:8080</span></div>
+      <div class="sys-item"><span>Email Alerts</span><span class="sys-badge badge-ok">ENABLED</span></div>
+      <div class="sys-item"><span>Uptime</span><span class="sys-badge badge-ok" id="st-uptime" style="font-size:9px">00:00:00</span></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title"><div class="panel-title-l">Detection Breakdown</div></div>
+      <div class="det-item"><div class="det-row"><span class="det-name" style="color:var(--red)">Credit Cards</span><span class="det-count" id="d-cc">0</span></div><div class="bar-track"><div class="bar-fill" id="b-cc" style="width:0%;background:var(--red)"></div></div></div>
+      <div class="det-item"><div class="det-row"><span class="det-name" style="color:var(--orange)">API / AWS Keys</span><span class="det-count" id="d-api">0</span></div><div class="bar-track"><div class="bar-fill" id="b-api" style="width:0%;background:var(--orange)"></div></div></div>
+      <div class="det-item"><div class="det-row"><span class="det-name" style="color:var(--yellow)">Private Keys</span><span class="det-count" id="d-pk">0</span></div><div class="bar-track"><div class="bar-fill" id="b-pk" style="width:0%;background:var(--yellow)"></div></div></div>
+      <div class="det-item"><div class="det-row"><span class="det-name" style="color:var(--accent)">Encoded Payloads</span><span class="det-count" id="d-enc">0</span></div><div class="bar-track"><div class="bar-fill" id="b-enc" style="width:0%;background:var(--accent)"></div></div></div>
+      <div class="det-item"><div class="det-row"><span class="det-name" style="color:var(--green)">Keywords</span><span class="det-count" id="d-kw">0</span></div><div class="bar-track"><div class="bar-fill" id="b-kw" style="width:0%;background:var(--green)"></div></div></div>
+      <div class="det-item"><div class="det-row"><span class="det-name" style="color:#aa88ff">JWT Tokens</span><span class="det-count" id="d-jwt">0</span></div><div class="bar-track"><div class="bar-fill" id="b-jwt" style="width:0%;background:#aa88ff"></div></div></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title"><div class="panel-title-l">Monitor Scope</div></div>
+      <div style="padding:12px 16px">
+        <div style="font-family:var(--font-mono);font-size:10px;color:var(--accent);line-height:1.8" id="watch-dirs">
+          Detecting drives...<span class="caret">█</span>
+        </div>
+        <div style="margin-top:10px;font-family:var(--font-mono);font-size:9px;color:var(--muted);display:flex;flex-direction:column;gap:5px">
+          <div style="display:flex;justify-content:space-between"><span>Recursive</span><span style="color:var(--green)">YES</span></div>
+          <div style="display:flex;justify-content:space-between"><span>Debounce</span><span style="color:var(--text)">3.0s</span></div>
+          <div style="display:flex;justify-content:space-between"><span>Entropy threshold</span><span style="color:var(--text)">7.2 bits</span></div>
+          <div style="display:flex;justify-content:space-between"><span>API</span><span style="color:var(--text)">:8080/api</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+    <div class="charts-row">
+      <div class="panel sparkline-wrap">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:2px;color:var(--muted);margin-bottom:8px">THREAT ACTIVITY (24H)</div>
+        <div class="spark-value" id="spark-val">0</div>
+        <div class="spark-label">threats today</div>
+        <canvas id="sparkCanvas" width="200" height="48"></canvas>
+      </div>
+      <div class="panel donut-wrap">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:2px;color:var(--muted);margin-bottom:4px">SEVERITY DISTRIBUTION</div>
+        <div class="donut-chart">
+          <canvas id="donutCanvas" width="80" height="80"></canvas>
+          <div class="donut-legend">
+            <div class="legend-row"><div class="legend-dot" style="background:var(--critical)"></div>Critical<span class="legend-pct" id="p-crit">0%</span></div>
+            <div class="legend-row"><div class="legend-dot" style="background:var(--red)"></div>High<span class="legend-pct" id="p-high">0%</span></div>
+            <div class="legend-row"><div class="legend-dot" style="background:var(--orange)"></div>Medium<span class="legend-pct" id="p-med">0%</span></div>
+            <div class="legend-row"><div class="legend-dot" style="background:var(--yellow)"></div>Low<span class="legend-pct" id="p-low">0%</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="panel gauge-wrap">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:2px;color:var(--muted);margin-bottom:4px;align-self:flex-start">AVG FILE ENTROPY</div>
+        <canvas id="gaugeCanvas" width="160" height="90" style="margin-top:4px"></canvas>
+        <div class="gauge-value" id="gauge-val">0.00</div>
+        <div class="gauge-sub">BITS / BYTE</div>
+      </div>
+    </div>
+
+    <div class="panel alert-feed">
+      <div class="panel-title">
+        <div class="panel-title-l">Live Alert Feed</div>
+        <div class="live-ind"><div class="live-dot"></div>REAL-TIME</div>
+      </div>
+      <div class="controls">
+        <button class="ctrl-btn active" onclick="setFilter('all',this)">ALL</button>
+        <button class="ctrl-btn" onclick="setFilter('critical',this)">CRITICAL</button>
+        <button class="ctrl-btn" onclick="setFilter('high',this)">HIGH</button>
+        <button class="ctrl-btn" onclick="setFilter('medium',this)">MEDIUM</button>
+        <button class="ctrl-btn" onclick="setFilter('low',this)">LOW</button>
+        <div class="ctrl-sep"></div>
+        <button class="ctrl-btn" onclick="clearAlerts()">CLEAR</button>
+      </div>
+      <div class="feed-header">
+        <span>Time</span><span>Severity</span><span>File</span><span>Summary</span><span>Method</span><span style="text-align:right">Entropy</span>
+      </div>
+      <div class="feed-body" id="feed"></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <span>DLP SHIELD v1.0 — SYSTEM-WIDE INTELLIGENT DATA LOSS PREVENTION</span>
+  <div class="footer-right">
+    <span id="f-files">FILES: 0</span>
+    <span>API: localhost:8080/api/stats</span>
+    <span id="f-uptime">UPTIME: 00:00:00</span>
+  </div>
+</footer>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-title" id="modal-title">Alert Detail</div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<script>
+// ── State ─────────────────────────────────────────────────────────────────────
+const st = {
+  alerts:[], filter:'all',
+  stats:{ total:0, threats:0, clean:0, entropyFiles:0, encoded:0,
+          avgEntropy:0, counts:{critical:0,high:0,medium:0,low:0},
+          detections:{cc:0,api:0,pk:0,enc:0,kw:0,jwt:0},
+          sparkData:new Array(24).fill(0), uptime:0 }
+};
+
+// ── Socket.IO connection ──────────────────────────────────────────────────────
+const socket = io({ transports:['websocket','polling'], reconnectionDelay:2000 });
+
+socket.on('connect', () => {
+  setBadge(true);
+  checkOllama();
+});
+socket.on('disconnect', () => setBadge(false));
+
+socket.on('stats', data => {
+  st.stats = data;
+  renderStats();
+});
+
+socket.on('alerts', data => {
+  st.alerts = data;
+  renderFeed();
+});
+
+socket.on('alert', alert => {
+  st.alerts.unshift(alert);
+  if (st.alerts.length > 200) st.alerts.pop();
+  renderFeed(true);
+});
+
+// ── Connection badge ──────────────────────────────────────────────────────────
+function setBadge(live) {
+  const b = document.getElementById('conn-badge');
+  const t = document.getElementById('conn-text');
+  b.className = 'conn-badge ' + (live ? 'live' : 'offline');
+  t.textContent = live ? 'LIVE' : 'RECONNECTING...';
+}
+
+// ── Clock ─────────────────────────────────────────────────────────────────────
+setInterval(() => {
+  document.getElementById('clock').textContent = new Date().toTimeString().slice(0,8);
+  const up = st.stats.uptime || 0;
+  const h=String(Math.floor(up/3600)).padStart(2,'0');
+  const m=String(Math.floor((up%3600)/60)).padStart(2,'0');
+  const s=String(up%60).padStart(2,'0');
+  const upStr = `${h}:${m}:${s}`;
+  const el = document.getElementById('st-uptime');
+  if (el) el.textContent = upStr;
+  const fel = document.getElementById('f-uptime');
+  if (fel) fel.textContent = `UPTIME: ${upStr}`;
+  st.stats.uptime = (st.stats.uptime || 0) + 1;
+}, 1000);
+
+// ── Check Ollama ──────────────────────────────────────────────────────────────
+async function checkOllama() {
+  try {
+    const r = await fetch('http://localhost:11434/api/tags', { signal: AbortSignal.timeout(2000) });
+    document.getElementById('st-llm').textContent = r.ok ? 'ONLINE' : 'OFFLINE';
+    document.getElementById('st-llm').className = 'sys-badge ' + (r.ok ? 'badge-ok' : 'badge-err');
+  } catch {
+    document.getElementById('st-llm').textContent = 'OFFLINE';
+    document.getElementById('st-llm').className = 'sys-badge badge-err';
+  }
+}
+setInterval(checkOllama, 30000);
+
+// ── Fetch watch dirs from API ─────────────────────────────────────────────────
+async function loadWatchDirs() {
+  try {
+    const r = await fetch('/api/status');
+    const d = await r.json();
+    document.getElementById('f-files').textContent = `FILES: ${st.stats.total || 0}`;
+  } catch {}
+}
+setInterval(loadWatchDirs, 5000);
+
+// ── Render stats ──────────────────────────────────────────────────────────────
+function renderStats() {
+  const s = st.stats;
+  setText('s-total',   s.total);
+  setText('s-threats', s.threats);
+  setText('s-entropy', s.entropyFiles);
+  setText('s-encoded', s.encoded);
+  setText('s-clean',   s.clean);
+  setText('f-files',   `FILES: ${s.total}`);
+  setText('spark-val', s.threats);
+
+  // Detection bars
+  const dets = s.detections || {};
+  const max = Math.max(...Object.values(dets), 1);
+  const map = { cc:'cc', api:'api', pk:'pk', enc:'enc', kw:'kw', jwt:'jwt' };
+  Object.entries(map).forEach(([k]) => {
+    setText('d-'+k, dets[k]||0);
+    const el = document.getElementById('b-'+k);
+    if (el) el.style.width = ((dets[k]||0)/max*100)+'%';
+  });
+
+  drawSparkline(s.sparkData || new Array(24).fill(0));
+  drawDonut(s.counts || {});
+  drawGauge(s.avgEntropy || 0);
+}
+
+function setText(id, val) {
+  const el = document.getElementById(id);
+  if (el) el.textContent = val;
+}
+
+// ── Alert feed ────────────────────────────────────────────────────────────────
+function renderFeed(newAlert=false) {
+  const feed = document.getElementById('feed');
+  const list = st.filter === 'all' ? st.alerts : st.alerts.filter(a => a.severity === st.filter);
+
+  if (!list.length) {
+    feed.innerHTML = `<div class="empty-feed">NO ALERTS — SYSTEM CLEAN<br><br>Drop files into the monitored directory to scan them.</div>`;
+    return;
+  }
+
+  feed.innerHTML = list.map((a,i) => {
+    const ec = a.entropy>7.2?'ent-high':a.entropy>5?'ent-warn':'ent-ok';
+    return `<div class="alert-row${newAlert&&i===0?' new':''}" onclick="openModal(${a.id})">
+      <span class="alert-time">${a.time||'--:--:--'}</span>
+      <span class="sev-badge sev-${a.severity}">${(a.severity||'low').toUpperCase()}</span>
+      <span class="alert-file">${a.file||'unknown'}</span>
+      <span class="alert-summary">${a.summary||''}</span>
+      <span class="alert-method">${(a.methods||[]).join(' · ')||'—'}</span>
+      <span class="alert-entropy ${ec}">${(a.entropy||0).toFixed(2)}</span>
+    </div>`;
+  }).join('');
+}
+
+function setFilter(f, btn) {
+  st.filter = f;
+  document.querySelectorAll('.ctrl-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderFeed();
+}
+
+function clearAlerts() { st.alerts = []; renderFeed(); }
+
+// ── Modal ─────────────────────────────────────────────────────────────────────
+function openModal(id) {
+  const a = st.alerts.find(x => x.id === id);
+  if (!a) return;
+  document.getElementById('modal-title').textContent = `Alert — ${(a.severity||'').toUpperCase()}`;
+  const ec  = a.entropy>7.2?'var(--red)':a.entropy>5?'var(--orange)':'var(--green)';
+  const rs  = a.riskScore||0;
+  const rsc = rs>=65?'var(--critical)':rs>=45?'var(--red)':rs>=30?'var(--orange)':'var(--yellow)';
+
+  let violHtml = '';
+  if (a.violationContent && a.violationContent.length) {
+    violHtml += '<div class="section-label">Violation Content</div>';
+    a.violationContent.forEach(v => {
+      const ctx = (v.context||'').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+      const m   = (v.match||'').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+      violHtml += `<div class="violation-block">
+        <div class="violation-type">${v.type}</div>
+        <div class="violation-match">${m}</div>
+        ${ctx ? `<div class="violation-context">${ctx}</div>` : ''}
+      </div>`;
+    });
+  }
+
+  let decHtml = '';
+  if (a.decodedSnippets && a.decodedSnippets.length) {
+    decHtml += '<div class="section-label">Decoded Content</div>';
+    a.decodedSnippets.forEach(d => {
+      const snip = (d.snippet||'').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+      decHtml += `<div class="decoded-block">
+        <div class="decoded-method">${d.method} decoded</div>
+        <div class="decoded-snippet">${snip}</div>
+      </div>`;
+    });
+  }
+
+  document.getElementById('modal-body').innerHTML = `
+    <div class="detail-row"><div class="detail-key">Timestamp</div><div class="detail-val">${a.fullTime||a.time}</div></div>
+    <div class="detail-row"><div class="detail-key">File</div><div class="detail-val">${a.fullFile||a.file}</div></div>
+    <div class="detail-row"><div class="detail-key">Severity</div><div class="detail-val">
+      <span class="sev-badge sev-${a.severity}">${(a.severity||'').toUpperCase()}</span>
+    </div></div>
+    <div class="detail-row"><div class="detail-key">Risk Score</div><div class="detail-val">
+      <span style="color:${rsc};font-weight:700">${rs}/100</span>
+      <div class="risk-meter"><div class="risk-fill" style="width:${rs}%;background:${rsc}"></div></div>
+    </div></div>
+    <hr class="detail-divider">
+    <div class="detail-row"><div class="detail-key">Summary</div><div class="detail-val">${a.summary}</div></div>
+    <div class="detail-row"><div class="detail-key">Encoding</div><div class="detail-val">${(a.methods||[]).join(', ')||'None'}</div></div>
+    <div class="detail-row"><div class="detail-key">Entropy</div><div class="detail-val" style="color:${ec}">${(a.entropy||0).toFixed(4)} bits/byte ${a.entropy>7.2?'← SUSPICIOUS':''}</div></div>
+    <div class="detail-row"><div class="detail-key">Patterns</div><div class="detail-val">${(a.patterns||[]).join(', ')||'None'}</div></div>
+    <div class="detail-row"><div class="detail-key">Keywords</div><div class="detail-val">${(a.keywords||[]).join(', ')||'None'}</div></div>
+    <hr class="detail-divider">
+    ${violHtml}
+    ${decHtml}
+    <hr class="detail-divider">
+    <div class="detail-row"><div class="detail-key">LLM Result</div><div class="detail-val" style="color:${a.llmSensitive?'var(--red)':'var(--green)'}">${a.llmSensitive?'⚠ SENSITIVE':'✓ Clean'} (${Math.round((a.llmConf||0)*100)}% confidence)</div></div>
+    <div class="detail-row"><div class="detail-key">LLM Reason</div><div class="detail-val">${a.llmReason||'—'}</div></div>
+    <div class="detail-row"><div class="detail-key">Categories</div><div class="detail-val">${(a.llmCats||[]).join(', ')||'—'}</div></div>`;
+  document.getElementById('modal').classList.add('open');
+}
+function closeModal(){ document.getElementById('modal').classList.remove('open'); }
+document.addEventListener('keydown', e => { if(e.key==='Escape') closeModal(); });
+
+// ── Sparkline ─────────────────────────────────────────────────────────────────
+function drawSparkline(data) {
+  const c=document.getElementById('sparkCanvas'), ctx=c.getContext('2d');
+  const W=c.width, H=c.height;
+  ctx.clearRect(0,0,W,H);
+  const max=Math.max(...data,1), step=W/(data.length-1);
+  ctx.beginPath(); ctx.moveTo(0,H-(data[0]/max)*H*0.85-4);
+  data.forEach((v,i)=>ctx.lineTo(i*step,H-(v/max)*H*0.85-4));
+  ctx.strokeStyle='#00d4ff'; ctx.lineWidth=1.5; ctx.stroke();
+  ctx.lineTo((data.length-1)*step,H); ctx.lineTo(0,H); ctx.closePath();
+  const g=ctx.createLinearGradient(0,0,0,H);
+  g.addColorStop(0,'rgba(0,212,255,0.25)'); g.addColorStop(1,'rgba(0,212,255,0)');
+  ctx.fillStyle=g; ctx.fill();
+}
+
+// ── Donut ─────────────────────────────────────────────────────────────────────
+function drawDonut(counts) {
+  const c=document.getElementById('donutCanvas'), ctx=c.getContext('2d');
+  const W=c.width, H=c.height; ctx.clearRect(0,0,W,H);
+  const { critical=0, high=0, medium=0, low=0 } = counts;
+  const total=critical+high+medium+low||1;
+  let angle=-Math.PI/2;
+  [{v:critical,color:'#ff0055'},{v:high,color:'#ff3355'},{v:medium,color:'#ff8c00'},{v:low,color:'#ffd700'}].forEach(s=>{
+    const sw=(s.v/total)*Math.PI*2; if(!sw) return;
+    ctx.beginPath(); ctx.moveTo(40,40); ctx.arc(40,40,34,angle,angle+sw); ctx.closePath();
+    ctx.fillStyle=s.color; ctx.fill(); angle+=sw;
+  });
+  ctx.beginPath(); ctx.arc(40,40,22,0,Math.PI*2); ctx.fillStyle='#0d1117'; ctx.fill();
+  ctx.fillStyle='#00d4ff'; ctx.font='bold 12px "Space Mono"'; ctx.textAlign='center'; ctx.textBaseline='middle';
+  ctx.fillText(st.stats.threats||0,40,40);
+  ['crit','high','med','low'].forEach((k,i)=>{
+    const vals=[critical,high,medium,low];
+    document.getElementById('p-'+k).textContent=Math.round(vals[i]/total*100)+'%';
+  });
+}
+
+// ── Gauge ─────────────────────────────────────────────────────────────────────
+function drawGauge(avg) {
+  const c=document.getElementById('gaugeCanvas'), ctx=c.getContext('2d');
+  const W=c.width, H=c.height; ctx.clearRect(0,0,W,H);
+  const pct=avg/8, cx=W/2, cy=H-10, r=66;
+  ctx.beginPath(); ctx.arc(cx,cy,r,Math.PI,0); ctx.strokeStyle='#1c2a38'; ctx.lineWidth=10; ctx.lineCap='round'; ctx.stroke();
+  const color=avg>7.2?'#ff3355':avg>5?'#ff8c00':'#00ff88';
+  ctx.beginPath(); ctx.arc(cx,cy,r,Math.PI,Math.PI-pct*Math.PI,false); ctx.strokeStyle=color; ctx.lineWidth=10; ctx.stroke();
+  document.getElementById('gauge-val').textContent=avg.toFixed(2);
+  document.getElementById('gauge-val').style.color=color;
+}
+
+// ── Initial render ────────────────────────────────────────────────────────────
+renderStats();
+renderFeed();
+drawSparkline(new Array(24).fill(0));
+drawDonut({});
+drawGauge(0);
+</script>
+</body>
+</html>
